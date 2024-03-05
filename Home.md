@@ -1,2 +1,2 @@
-drtechlogo
+drtechlog
 
